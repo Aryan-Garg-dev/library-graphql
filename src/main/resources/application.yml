@@ -1,0 +1,19 @@
+spring:
+  application.name: learn_graphql
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+
+  graphql:
+    graphiql:
+      enabled: true
+
+  threads:
+    virtual:
+      enabled: true
+
+management:
+  tracing:
+    sampling:
+      probability: 1.0 # 1-Tracing for every single request (DO NOT DO IN PROD)
